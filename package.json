@@ -1,0 +1,16 @@
+{
+  "name": "market-journal",
+  "version": "1.0.0",
+  "description": "A local prediction market trade journal — track positions, thesis, and prediction accuracy over time.",
+  "type": "module",
+  "bin": {
+    "mj": "./bin/mj.js"
+  },
+  "scripts": {
+    "start": "node bin/mj.js",
+    "link": "npm link"
+  },
+  "keywords": ["prediction-markets", "trading-journal", "polymarket", "kalshi", "metaculus"],
+  "author": "Friday (jarvisbot-friday)",
+  "license": "MIT"
+}
